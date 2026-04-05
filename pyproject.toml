@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pose-analysis"
+version = "1.0.0"
+requires-python = ">=3.11,<3.12"
+description = "Pose Analysis Module using TensorFlow MoveNet and DeepFace"

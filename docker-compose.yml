@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  fluxtalk-demo:
+    build: .
+    container_name: fluxtalk-pose-analysis
+    ports:
+      - "8888:8888" # Jupyter notebook
+    volumes:
+      - .:/app
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+    stdin_open: true
+    tty: true
